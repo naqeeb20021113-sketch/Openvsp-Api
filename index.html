@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediMart | Medical Items</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <h1 class="logo">MediMart</h1>
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hero-content container">
+        <h2>Your trusted source for medical essentials</h2>
+        <p>
+          Explore quality healthcare supplies for homes, clinics, and hospitals.
+        </p>
+        <a href="#products" class="btn">Shop Medical Items</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="categories" class="section">
+        <h3>Shop by Category</h3>
+        <div class="category-grid">
+          <article>First Aid</article>
+          <article>Diagnostics</article>
+          <article>Personal Protective Equipment</article>
+          <article>Mobility Aids</article>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <div class="section-heading">
+          <h3>Featured Medical Items</h3>
+          <input id="searchInput" type="text" placeholder="Search products..." />
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="container footer-content">
+        <p>Need help? Email: support@medimart.example</p>
+        <p>&copy; 2026 MediMart. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
